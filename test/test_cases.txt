@@ -1,0 +1,62 @@
+CRASH RECOVERY DEMO - TEST CASES
+
+TEST 1: SET
+Action:
+Choose option 1.
+Enter key: name
+Enter value: Zahra
+
+Expected:
+Value stored successfully!
+
+TEST 2: GET
+Action:
+Choose option 2.
+Enter key: name
+
+Expected:
+Value: Zahra
+
+TEST 3: UPDATE
+Action:
+Choose option 4.
+Enter key: name
+Enter new value: Student
+
+Expected:
+Value stored successfully!
+
+TEST 4: DELETE
+Action:
+Choose option 3.
+Enter key: name
+
+Expected:
+Delete operation completed!
+
+TEST 5: COMMITTED CRASH
+Action:
+Choose option 6.
+Restart the program.
+Choose option 2.
+Enter key: crash_demo
+
+Expected:
+Value: recovered
+
+TEST 6: INCOMPLETE TRANSACTION
+Action:
+Choose option 8.
+Restart the program.
+Choose option 2.
+Enter key: incomplete_demo
+
+Expected:
+Value: Key not found!
+
+TEST 7: MANUAL RECOVERY
+Action:
+Choose option 5.
+
+Expected:
+Recovery process completed!

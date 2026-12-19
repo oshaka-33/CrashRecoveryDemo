@@ -1,0 +1,4 @@
+SET student muskan
+COMMIT
+SET student zara
+COMMIT

@@ -1,0 +1,10 @@
+
+# Compiled executable
+main.exe
+*.o
+
+# Temporary files
+*.tmp
+
+# VS Code workspace settings
+.vscode/

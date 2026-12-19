@@ -1,0 +1,12 @@
+CXX = g++
+CXXFLAGS = -std=c++11 -Wall
+
+TARGET = main.exe
+
+SOURCES = main.cpp storage.cpp wal.cpp recovery.cpp
+
+all:
+	$(CXX) $(CXXFLAGS) $(SOURCES) -o $(TARGET)
+
+clean:
+	del $(TARGET)
